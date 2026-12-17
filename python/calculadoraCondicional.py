@@ -11,7 +11,7 @@ while True:
     print("c. multiplicar")
     print("d. dividir")
     print("e. potencia")
-    print("f. raiz")
+    print("f. radicacion")
     print("g. salir")
     print("********************************")
     
@@ -42,8 +42,8 @@ while True:
          num1 = input("ingrese el primer numero: ")
          num1 = int(num1)
          num2 = input("ingrese el segundo numero: ")
-         num2 = input(num2)
-         print("el resultado de la division es: ", num1 / num2)
+         num2 = int(num2)
+         print("el resultado de la division es: ", num1 / num2) 
 
     elif opcion == "e":
          num1 = input("ingrese el primer numero: ")
@@ -57,7 +57,7 @@ while True:
          num1 = int(num1)
          num2 = input("imgrese el segundo numero: ")
          num2 = int(num2)
-         print("el resultado de la rais es: ", num1 ** (4 / num2))
+         print("el resultado de la radicacion es: ", num1**(1/num2))
 
     elif opcion == "g":
         print("gracias por usar mi calculadora")
